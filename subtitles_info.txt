@@ -1,0 +1,26 @@
+# Subtitles for [Toonworld4all] Re Zero - Starting Life in Another World S02E12 1080p HEVC 10bit BluRay Multi Audio ESub
+
+Language: eng
+Title: Toonworld4all.me
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/8edbc32a232c0d78_eng_0.ass
+Filename: 8edbc32a232c0d78_eng_0.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: Signs@EMBER
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/6ce02235540c2a64_eng_1.ass
+Filename: 6ce02235540c2a64_eng_1.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: Dialogue@EMBER
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/db47b8d715af7164_eng_2.ass
+Filename: db47b8d715af7164_eng_2.ass
+
+--------------------------------------------------------------------------------
+

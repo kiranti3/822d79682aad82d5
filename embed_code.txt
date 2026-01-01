@@ -1,0 +1,10 @@
+Video URL:
+https://kiranti3.github.io/player/?list=https://raw.githubusercontent.com/kiranti3/822d79682aad82d5/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://kiranti3.github.io/player/?list=https://raw.githubusercontent.com/kiranti3/822d79682aad82d5/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Toonworld4all.me): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/8edbc32a232c0d78_eng_0.ass
+  - eng (Signs@EMBER): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/6ce02235540c2a64_eng_1.ass
+  - eng (Dialogue@EMBER): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/db47b8d715af7164_eng_2.ass
